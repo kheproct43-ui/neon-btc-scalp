@@ -1,6 +1,10 @@
 # NEON BTC Scalp Bot (`btc-race-4h-20261201-1000`)
 
-Deterministic 1-minute Orca Whirlpool cbBTC/USDC trading bot for `make.fun` `bars-replay/v1`.
+[![make.fun · btc-race-4h-20261201-1000](https://make.fun/badge/btc-race-4h-20261201-1000.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![rank](https://make.fun/badge/btc-race-4h-20261201-1000/kheproct43-ui/neon-btc-scalp/rank.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+[![reward](https://make.fun/badge/btc-race-4h-20261201-1000/kheproct43-ui/neon-btc-scalp/reward.svg)](https://make.fun/bounty/btc-race-4h-20261201-1000?utm_source=github&utm_medium=readme&utm_campaign=btc-race-4h-20261201-1000)
+
+Deterministic 1-minute Orca Whirlpool cbBTC/USDC trading bot for [make.fun's BTC scalp race](https://make.fun/bounty/btc-race-4h-20261201-1000) (`bars-replay/v1`).
 
 ## Strategy Architecture
 - **Multi-Scale Trend Filter**: `EMA(16)` / `EMA(48)` / `EMA(120)` with hysteresis (`+10 bps` entry / `-15 bps` exit) and `EMA(48)` slope confirmation to filter 1-minute DEX pool noise.
